@@ -1,0 +1,162 @@
+img{
+width: 650px;
+height: 320px;
+float: left;
+}
+.bike{
+text-align: left;
+width: 75%;
+}
+.car{
+margin: 100px auto;
+}
+.ay{
+flex: 1;
+}
+.nav{
+    text-align: center; /* Centers the links */
+    margin-top: 20px;
+}
+
+.nav a{
+    display: inline-block;
+    text-decoration: none;
+    background-color: blue;
+    color: purple;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 20px; /* Makes the corners round */
+}
+.whatsapp{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+
+.whatsapp img{
+    width: 60px;
+    height: 60px;
+}
+.whatsapp-links{
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+
+    display: flex;
+    gap: 15px;   /* Space between the two icons */
+}
+
+.whatsapp-links img{
+    width: 60px;
+    height: 60px;
+}
+.marfed{
+margin: 100px auto;
+width: 75%;
+}
+.imgboy{
+float: left;
+}
+.gallery{
+    width: 600px;
+    margin: auto;
+    text-align: center;
+}
+.gallery{
+    width: 900px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+/* Small images */
+.thumbnails{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.thumbnails img{
+    width: 300px;
+    height: 290px;
+    object-fit: cover;
+    cursor: pointer;
+    border-radius: 8px;
+    border: 2px solid gray;
+    transition: 0.3s;
+}
+
+.thumbnails img:hover{
+    transform: scale(1.1);
+    border: 2px solid red;
+}
+.mans{
+    text-align: center; /* Centers the links */
+    margin-top: 20px;
+}
+
+.mans a{
+    display: inline-block;
+    text-decoration: none;
+    background-color: orangered;
+    color: purple;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 20px; /* Makes the corners round */
+}
+.form{
+    text-align: center; /* Centers the links */
+    margin-top: 20px;
+}
+
+.form a{
+    display: inline-block;
+    text-decoration: none;
+    background-color: purple;
+    color: purple;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 20px; /* Makes the corners round */
+}
+.fard{
+    text-align: center; /* Centers the links */
+    margin-top: 20px;
+}
+
+.fard a{
+    display: inline-block;
+    text-decoration: none;
+    background-color: aqua;
+    color: purple;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 20px; /* Makes the corners round */
+}
+.mads{
+    text-align: center; /* Centers the links */
+    margin-top: 20px;
+}
+
+.mads a{
+    display: inline-block;
+    text-decoration: none;
+    background-color:brown;
+    color: purple;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 20px; /* Makes the corners round */
+}
+.fom{
+    text-align: center; /* Centers the links */
+    margin-top: 20px;
+}
+
+.fom a{
+    display: inline-block;
+    text-decoration: none;
+    background-color:blueviolet;
+    color: blueviolet;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 20px; /* Makes the corners round */
+}
